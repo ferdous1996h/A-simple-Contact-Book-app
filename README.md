@@ -9,6 +9,10 @@ This is a simple form type contact book app. where you can:
 - Each card can be editable
 - we can delete,edit & cancel the edit dinamically
 
+## ScreenShot
+
+![screenshot](./IMG/Shoot1.png)
+
 ## Skill Acquired
 
 - How to pass data with sibling components
