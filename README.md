@@ -8,6 +8,7 @@ This is a simple form type contact book app. where you can:
 - Add name & city will add card to the app
 - Each card can be editable
 - we can delete,edit & cancel the edit dinamically
+- Memories will not wipeout after close the browser
 
 ## ScreenShot
 
@@ -24,6 +25,7 @@ This is a simple form type contact book app. where you can:
 - How to show dynamic data in form using **defaultValue** in input element
 - Use Button type = 'button' to avoid unwanted click in enter, wheather enter is
   only for save Button
+- Add localStorage in react
 
 ## TechStack
 
