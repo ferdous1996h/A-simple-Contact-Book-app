@@ -1,9 +1,18 @@
 import Header from './components/Header';
 import Cards from './components/Cards';
 import { nanoid } from 'nanoid';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 export default function App() {
   const [data, setData] = useState([]);
+  useEffect(() => {
+    const data = localStorage.getItem('contacts');
+    if (data) setData(JSON.parse(data));
+  }, []);
+  useEffect(() => {
+    localStorage.setItem('contacts', JSON.stringify(data));
+  }, [data]);
+
+  
   function handleInputInfo(formData) {
     const inputInfoName = formData.get('name');
     const inputInfoCity = formData.get('city');
@@ -35,7 +44,7 @@ export default function App() {
   function handleDelete(targetId) {
     const newColumn = [...data];
     const targetEle = newColumn.filter(ele => ele.id !== targetId);
-    setData(targetEle)
+    setData(targetEle);
   }
   return (
     <main className="app_Container">
