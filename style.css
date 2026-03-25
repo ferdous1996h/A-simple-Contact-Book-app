@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+body{
+  background: #E2E3E7;
+}
+.app_Container{
+  width: 90%;
+  margin: 0 auto;
+  margin-top: 40px;
+}
+.header_Top p{
+  margin: 10px 0;
+}
+.header_Input{
+  background-color: white;
+  height: 100px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  justify-content: center;
+}
+.input_Wrapper{
+  display: inline-block;
+  border: 1px solid black;
+  padding: 5px;
+}
+.input_Wrapper:focus-within{
+  border-color: #0066cc;
+}
+.input_Wrapper input{
+  border: none;
+  /* outline: none; */
+  padding: 8px;
+}
+.input_Wrapper label{
+  padding: 7px;
+}
+form button{
+  padding: 10px 15px;
+  background: rgb(107, 1, 255);
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+}
+form{
+  display: flex;
+  gap: 10px;
+  margin: 15px;
+}
+.app_Body_Container{
+  margin: 25px 0;
+}
+.single_Card{
+  background: white;
+  width: 370px;
+  height: 220px;
+  border-radius: 18px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.single_Card button{
+  align-self: flex-end;
+  padding: 8px 12px;
+  font-weight: 900;
+  cursor: pointer;
+}
+.single_Card span p{
+  padding: 15px 0;
+}
+.app_Body_Container{
+  display: flex;
+  gap:  15px;
+  flex-wrap: wrap;
+}
