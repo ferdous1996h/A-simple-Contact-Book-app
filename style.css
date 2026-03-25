@@ -26,22 +26,28 @@ body{
   justify-content: center;
 }
 .input_Wrapper{
-  display: inline-block;
-  border: 1px solid black;
+  /* display: inline-block; */
+  border: 2px solid rgb(194, 194, 194);
+  border-radius: 8px;
   padding: 5px;
+  display: flex;
+  transition: all 0.1s ease;
 }
 .input_Wrapper:focus-within{
-  border-color: #0066cc;
+  /* border-color: #0066cc; */
+  border: 2px solid #0066cc;
 }
 .input_Wrapper input{
   border: none;
-  /* outline: none; */
+  outline: none;
   padding: 8px;
+  font-size: large;
 }
 .input_Wrapper label{
   padding: 7px;
+  border-right:.5px solid rgb(190, 190, 190) ;
 }
-form button{
+form .addC{
   padding: 10px 15px;
   background: rgb(107, 1, 255);
   color: white;
@@ -80,4 +86,35 @@ form{
   display: flex;
   gap:  15px;
   flex-wrap: wrap;
+}
+.cardBox{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+.cardForm{
+  margin: 0;
+  gap: 10px;
+  display: inline-block;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.smallW{
+  padding: 0;
+  width: 100%;
+}
+.card_Bottom_BTN{
+  display: flex;
+  justify-content: space-between;
+}
+.dltBTN{
+  background: #CC4F89; 
+  color: white;
+}
+.doneBTN{
+  background: #382CBF;
+  color:white;
+  margin-left: 5px;
 }

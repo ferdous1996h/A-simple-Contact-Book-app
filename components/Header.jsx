@@ -16,7 +16,7 @@ export default function Header({ clk }) {
             <label htmlFor="city_Id">City</label>
             <input type="text" name="city" id="city_Id" required/>
           </div>
-          <button type="submit">Add contact</button>
+          <button type="submit" className="addC">Add contact</button>
         </form>
       </section>
     </>
