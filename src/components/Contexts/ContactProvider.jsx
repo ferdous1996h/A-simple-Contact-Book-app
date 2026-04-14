@@ -1,18 +1,14 @@
-import Header from './components/Header';
-import Cards from './components/Cards';
-import { nanoid } from 'nanoid';
 import { useState, useEffect } from 'react';
-export default function App() {
-  const [data, setData] = useState([]);
-  useEffect(() => {
-    const data = localStorage.getItem('contacts');
-    if (data) setData(JSON.parse(data));
-  }, []);
+import { nanoid } from 'nanoid';
+import { ContactContext } from './ContactContext';
+export default function ContactProvider({ children }) {
+  const [data, setData] = useState(() => {
+    const info = localStorage.getItem('contacts');
+    return info ? JSON.parse(info) : [];
+  });
   useEffect(() => {
     localStorage.setItem('contacts', JSON.stringify(data));
   }, [data]);
-
-  
   function handleInputInfo(formData) {
     const inputInfoName = formData.get('name');
     const inputInfoCity = formData.get('city');
@@ -47,14 +43,10 @@ export default function App() {
     setData(targetEle);
   }
   return (
-    <main className="app_Container">
-      <Header clk={handleInputInfo} />
-      <Cards
-        objData={data}
-        clkEdit={punchEdit}
-        onSave={handleEdit}
-        onDLT={handleDelete}
-      />
-    </main>
+    <ContactContext.Provider
+      value={{ handleInputInfo, data, punchEdit, handleEdit, handleDelete }}
+    >
+      <main className="app_Container">{children}</main>
+    </ContactContext.Provider>
   );
 }

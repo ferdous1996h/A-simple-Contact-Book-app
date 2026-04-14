@@ -16,6 +16,8 @@ This is a simple form type contact book app. where you can:
 
 ## Skill Acquired
 
+- How to stop **Prop Driling** using **_useContext_**
+- context shouldn't be export on same component export file
 - How to pass data with sibling components
 - How Callbackfunction send data to parent and share with another children
 - How click in **Edit** child change object property on parent and render card
